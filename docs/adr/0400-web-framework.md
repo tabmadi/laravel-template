@@ -1,4 +1,4 @@
-# ADR-0115: Web framework and starter scope
+# ADR-0400: Web framework and starter scope
 
 - **Status:** Accepted
 - **Decides:** The project starts with Laravel 13, Blade, Eloquent, and a portable local SQLite database.
