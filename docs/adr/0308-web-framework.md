@@ -1,4 +1,4 @@
-# ADR-0400: Web framework and starter scope
+# ADR-0308: Web framework and starter scope
 
 - **Status:** Accepted
 - **Decides:** The project starts with Laravel 13, Blade, Eloquent, and a portable local SQLite database.
@@ -28,6 +28,8 @@ The sample needs a web form, validation, database writes, and tests. The first r
 - [Symfony setup](https://symfony.com/doc/current/setup.html), [Slim](https://www.slimframework.com/docs/v4/), and [Laravel databases](https://laravel.com/docs/13.x/database).
 
 ## Decision
+
+Symfony is the runner-up of Laravel, per [ADR-0002](0002-tool-adoption.md).
 
 The starter uses the Laravel 13 application layout. Blade serves the notes form and list, and Eloquent stores notes in SQLite. The sample uses Laravel web middleware and server-side validation.
 

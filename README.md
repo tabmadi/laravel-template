@@ -80,15 +80,16 @@ nix develop
 just setup
 ```
 
-1. Set the name and description in `composer.json`. Run `composer update --lock` and `just deps-sync`.
-2. Replace the sample routes, note code, view, migration, and tests with your app.
-3. Rewrite this README. Update the contacts in `.github/SECURITY.md` and the copyright line in `LICENSE`.
-4. Remove the setup line from `AGENTS.md` if it remains.
-5. Set GitHub to squash merge with the pull request title and an empty message body. Add the `RENOVATE_TOKEN` repository secret.
+1. Pin the template version of the copy with the command that `nix flake new` printed: `just template-pin <commit>`. ADR-0102 describes how a later template version reaches the project.
+2. Set the name and description in `composer.json`. Run `composer update --lock` and `just deps-sync`.
+3. Replace the sample routes, note code, view, migration, and tests with your app.
+4. Rewrite this README. Update the contacts in `.github/SECURITY.md` and the copyright line in `LICENSE`.
+5. Remove the setup line from `AGENTS.md` if it remains.
+6. Set GitHub to squash merge with the pull request title and an empty message body. Add the `RENOVATE_TOKEN` repository secret.
 
 ### With the GitHub template button
 
-Clone the new repository and run `nix develop`. Run `just init` to remove the template scope and the setup line from `AGENTS.md`.
+Clone the new repository and run `nix develop`. Run `just init` to pin the template commit that the copy came from, and to remove the template scope and the setup line from `AGENTS.md`.
 
 Before anyone else clones the new repo, replace the initial commit title.
 
