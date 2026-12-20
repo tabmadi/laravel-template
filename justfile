@@ -19,6 +19,10 @@ setup: in-shell
     test -e database/database.sqlite || touch database/database.sqlite
     php artisan migrate --no-interaction
 
+# Fetch every tool of the dev shell now, before work offline. Otherwise each one is fetched on its first use
+tools-fetch: in-shell
+    tabkit-tools fetch
+
 # Start the Laravel development server
 [positional-arguments]
 dev host="127.0.0.1" port="8000": in-shell
