@@ -16,7 +16,7 @@ Each ADR has a one-sentence **Decides** line and ends with a flat **Rules** sect
 | [0110](0110-php.md) | PHP 8.5, Composer with the Nix vendor builder, Pint, Larastan, Blade formatter, PHPUnit 13, and Phpactor are the PHP tools |
 | [0112](0112-release-and-versioning.md) | A repo that releases has one CalVer line derived from Conventional Commits, and SemVer is kept for anything published for an outside party to pin |
 | [0202](0202-secrets.md) | No plaintext secret enters a commit, a register holds the home of each credential, and every key of a person has an offline backup |
-| [0203](0203-policy-enforcement.md) | Each rule is enforced at the earliest layer that its party cannot bypass, one layer for each class, and review holds the rest |
+| [0203](0203-policy-enforcement.md) | Each rule is enforced at one layer, the earliest that its party cannot bypass, review holds the rest, and one table states the security standing |
 | [0300](0300-data.md) | The sample uses a local SQLite file and writes notes through an Eloquent model |
 | [0308](0308-web-framework.md) | The project starts with Laravel 13, Blade, Eloquent, and a portable local SQLite database |
 | [0602](0602-behaviour-requirements.md) | What the code does is a list of EARS requirements with IDs, a test cites each ID, and tabkit checks the trace |
