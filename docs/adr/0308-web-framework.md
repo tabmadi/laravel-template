@@ -1,6 +1,7 @@
 # ADR-0308: Web framework and starter scope
 
 - **Status:** Accepted
+- **Related:** [ADR-0002](0002-tool-adoption.md)
 - **Decides:** The project starts with Laravel 13, Blade, Eloquent, and a portable local SQLite database.
 
 ## Context

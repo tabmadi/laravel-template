@@ -11,8 +11,12 @@ default:
 pint := "php vendor/bin/pint --config .config/pint.json"
 blade := "blade-formatter --config .config/blade-formatter.json"
 
-# Install dependencies and prepare the local app
-setup: in-shell
+# Build the dev shell, install the git hooks, and prepare the local app
+setup:
+    nix develop --command just setup-app
+
+# Install the locked dependencies, create .env and its key if needed, and run the migrations
+setup-app: in-shell
     composer install --no-interaction --prefer-dist
     if [[ ! -e .env ]]; then umask 077; cp .env.example .env; fi
     if grep -qx 'APP_KEY=' .env; then php artisan key:generate --no-interaction; fi
@@ -79,7 +83,7 @@ test: in-shell
 # The fast gate: run it before you finish a change
 check: lint test
 
-# Run exactly what CI runs: every check of flake.nix, in the Nix sandbox
+# Run every check of flake.nix in the Nix sandbox, as CI does
 ci:
     nix flake check --print-build-logs --max-jobs auto
 

@@ -8,7 +8,7 @@ The tier is the exit cost: **1** is months, and it can touch user data. **2** is
 
 | Tool | Concern | Owning ADR | Licence | Governance | Runner-up | Recorded against |
 | --- | --- | --- | --- | --- | --- | --- |
-| Nix | the environment, the checks, and the packages | [0100](../adr/0100-toolchain.md) | LGPL-2.1 | NixOS Foundation | none | mise, asdf, Dev Containers, devbox, Flox, devenv, pixi, Guix |
+| Nix | the environment, the checks, and the packages | [0100](../adr/0100-toolchain.md) | LGPL-2.1 | NixOS Foundation | devenv | mise, asdf, Dev Containers, devbox, Flox, devenv, pixi, Guix |
 | PHP | the language | [0110](../adr/0110-php.md) | PHP-3.01 | The PHP Group | none | any other language |
 | Laravel | the web framework | [0308](../adr/0308-web-framework.md) | MIT | Laravel | Symfony | Slim, Symfony, a Laravel auth starter kit |
 | SQLite | the database | [0300](../adr/0300-data.md) | public domain | the SQLite developers | PostgreSQL | SQLite in memory, PostgreSQL |
@@ -36,6 +36,7 @@ The tier is the exit cost: **1** is months, and it can touch user data. **2** is
 | nixfmt | Nix formatting | none, it is the official formatter of Nix |
 | actionlint | the workflow lint | zizmor |
 | Zed | the supported editor | VS Code, a JetBrains IDE, Neovim, Helix |
+| nixd | the Nix language server that `.zed/settings.json` selects | nil |
 | Pint | the PHP formatter | Mago, PHP CS Fixer |
 | Larastan | the type checker | Mago, PHPStan alone |
 | Blade formatter | the Blade formatter | the Pint Blade rule, Prettier with the Blade plugin |
