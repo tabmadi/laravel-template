@@ -8,7 +8,7 @@
       "github\\.com/tabmadi"
       "blueprints"
     ];
-    description = "A Laravel application with Blade, SQLite, and a sandboxed CI gate";
+    description = "A Laravel application with Blade, SQLite, and a sandboxed quality gate";
     welcomeText = ''
       # A new project
 

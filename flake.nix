@@ -1,6 +1,6 @@
 # The toolchain, the git hooks, and the checks, per ADR-0100. The tabkit module holds every shared part.
 {
-  description = "A Laravel application with Blade, SQLite, and a sandboxed CI gate";
+  description = "A Laravel application with Blade, SQLite, and a sandboxed quality gate";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
